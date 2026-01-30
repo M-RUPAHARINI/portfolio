@@ -17,6 +17,7 @@ const skills = [
   { name: "React", icon: <FaReact />, color: "text-cyan-400" },
   { name: "Node.js", icon: <FaNodeJs />, color: "text-green-500" },
   { name: "MongoDB", icon: <SiMongodb />, color: "text-green-600" },
+  { name: "Tailwind CSS", icon: <SiTailwindcss />, color: "text-sky-400" },
   { name: "Git", icon: <FaGitAlt />, color: "text-red-500" },
   { name: "GitHub", icon: <FaGithub />, color: "text-gray-800 dark:text-white" },
 ];
